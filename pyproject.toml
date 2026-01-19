@@ -1,0 +1,14 @@
+[project]
+name = "maystro-img-search"
+version = "0.1.0"
+description = "Product image search with social media URL filtering"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "python-dotenv>=1.0.0",
+    "requests>=2.32.5",
+    "streamlit>=1.40.0",
+]
+
+[project.scripts]
+maystro-search = "main:main"
